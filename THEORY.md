@@ -116,6 +116,21 @@ This phase evaluates the systematic discrepancy within expansion velocity metric
 
 This phase evaluates the high-order multipole phase lag profiles within the cosmic microwave background by formalizing a zero-dependency 2-loop quantum gravity regularization matrix. Rather than incorporating free-fitting heuristic parameters, the framework tracks lookback quantum fluctuations across a frozen invariant parameter topology, satisfying covariant conservation derivative thresholds ($$\nabla_{\mu} T^{\mu\nu} = 0.0$$) with zero tensor variance under machine-precision execution.
 
+12. **[Phase 12: CMB Spectral Amplitude and Riemann Anchor Potential Wells](./docs/12_cmb_spectral_amplitude_anchors.md)**
+
+    * *Core Mathematical Concept*: Inverse squared Riemann Zeta critical-line derivative residues ($$1 / |\zeta'(s_n)|^2$$), Gaussian Unitary Ensemble (GUE) anchor spacing overlap ($$2\pi / \Delta\Omega_n$$), and Gram-point ridge quadrature ($$Z'(t) = 0$$).
+    * *Physical Boundary Condition*: Orthogonal decoupling of vertical acoustic power ratios ($$D_{l_n} / D_{l_1}$$) and inter-peak trough floor lifting across critical-line zeros ($$\Omega_1 \dots \Omega_3$$) bounded by the fundamental loop state $$\Omega_0 \equiv \Omega_1 - 2\pi$$.
+    * *Empirical Reference Target*: Planck 2018 primary acoustic peak ratios ($$1.00 \to 0.45 \to 0.44$$ reproduced as $$1.000 \to 0.417 \to 0.439$$) and non-zero normalized trough floors ($$l \approx 412, 675$$ at $$0.30 \to 0.31$$) using zero free parameters.
+
+This phase establishes the vertical amplitude framework of TDT cosmology by mapping squared temperature fluctuations onto topological potential wells anchored at non-trivial Riemann Zeta zeros. Without introducing baryonic drag or cold dark matter fitting parameters, the formulation captures the suppression of the second acoustic peak, the GUE-driven rebound of the third peak, and the floor lifting of intermediate spectral troughs across a zero-dependency analytic continuation kernel.
+
+13. **[Phase 13: Cosmic Floorplan Projection and Large-Scale Hyperuniform Topology](./docs/13_cosmic_floorplan_projection.md)**
+
+    * *Core Mathematical Concept*: Model-consistent observer distortion de-projection onto a 2D radial Bessel standing-wave lattice ($$J_m(k_n r) = 0$$), Poincaré disk conformal boundary compression, and a hyperuniform GUE Voronoi filament network.
+    * *Physical Boundary Condition*: Comoving simultaneity synchronization ($$a = 1$$) inverting light-cone lookback parallax, Fingers-of-God redshift-space elongation, and weak lensing shear up to the recombination horizon ($$r \to R_{\text{horizon}}$$).
+    * *Empirical Reference Target*: DESI and Euclid large-scale galaxy survey diagnostics predicting Class I hyperuniformity ($$S(k) \propto k^2$$), a $$15\text{ Mpc}$$ harmonic cosmic void cutoff, and multi-harmonic BAO concentric rings at $$150.0\text{ Mpc}$$, $$223.1\text{ Mpc}$$, and $$265.4\text{ Mpc}$$ ($$\Omega_1 : \Omega_2 : \Omega_3$$).
+
+This phase extends the Riemann Zeta and conformal projection topology from the primordial CMB surface to late-time large-scale cosmic structure. By inverting observer-induced spacetime distortions without circular $$\Lambda\text{CDM}$$ priors, the framework resolves the cosmic web into a deterministic Bessel–Poincaré–GUE manifold that yields falsifiable geometric signatures in spectroscopic galaxy catalogs.
 
 ---
 
