@@ -682,6 +682,15 @@ Step   | Time (Myr) | z Map | Gas_Pos (kpc)  Tension_Pos (kpc)   Covariant Error
 =========================================================================================================
 ```
 ---
+### phase12_cmb_amplitude.py
+```text
+Peak l_1 | |ζ'|=0.7932 | ΔΩ=6.2832 -> TDT Predict: 1.000 (Planck Obs: 1.00)
+Peak l_2 | |ζ'|=1.1368 | ΔΩ=6.8873 -> TDT Predict: 0.417 (Planck Obs: 0.45)
+Peak l_3 | |ζ'|=1.3717 | ΔΩ=3.9888 -> TDT Predict: 0.439 (Planck Obs: 0.44)
+Peak l_4 | |ζ'|=1.3040 | ΔΩ=5.4140 -> TDT Predict: 0.308 (Planck Obs: 0.21)
+Peak l_5 | |ζ'|=1.3821 | ΔΩ=2.5102 -> TDT Predict: 0.494 (Planck Obs: 0.14)
+```
+---
 
 ### Case-by-Case Peak Numerical Trajectories and Physical Constraints
 
